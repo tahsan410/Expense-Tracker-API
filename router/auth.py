@@ -84,7 +84,7 @@ def register_user(db: db_dependency, create_user: CreateUserRequest):
     db.commit()
     db.refresh(user_model)
 
-    return {"message": "User registered successfully", "id": user_model.id, "username": user_model.username, "email": user_model.email}
+    return {"message": "User registered successfully"}
 
 
 @router.post('/login')
